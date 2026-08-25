@@ -45,17 +45,31 @@ A product concept focused on helping intentional adults find meaningful relation
 
 🛠️ Skills
 
-Product Management
+## 🛠️ Skills & Tools
+
+### Product Management
 
 - Product Discovery
 - User Research
-- Problem Definition
 - Product Strategy
 - PRD Development
 - User Stories
 - Feature Prioritization
 - Product Roadmapping
 - Product Metrics & KPIs
+
+### Data & Analytics
+
+- Data Analysis
+- Microsoft Excel
+- Power BI
+
+### AI
+
+- AI Data Annotation
+- AI Model Evaluation
+- Data Quality Assurance
+- AI for Product Management
 
 Data & AI
 
