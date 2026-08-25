@@ -34,10 +34,10 @@ An SME financial health diagnostic tool designed to help small and medium-sized 
 
 ## Tools & Skills
 
-Microsoft Excel | Microsoft tools | Power BI | Product Management | Data Analysis | AI
+Microsoft Excel | Microsoft Tools | Power BI | Product Management | Data Analysis | AI
 
 ## Let's Connect
 
-LinkedIn: Add your LinkedIn profile here
+LinkedIn: https://www.linkedin.com/in/adelana-adewumi-70b312192?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
-Email: Add your professional email here
+Email:adelanaadewumi7@gmail.com / adelanaadewumi1@outlook.com
