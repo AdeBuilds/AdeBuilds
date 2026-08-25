@@ -21,6 +21,7 @@ I am a Product Management professional passionate about building user-centred pr
 
 ### FinSight
 An SME financial health diagnostic tool designed to help small and medium-sized businesses understand their financial health and make better-informed decisions.
+Try the FinSight Prototype (https://finsightaiapp.vercel.app)
 
 🔗 [View FinSight Portfolio](https://github.com/AdeBuilds/product-management-portfolio)
 
@@ -40,4 +41,4 @@ Microsoft Excel | Microsoft Tools | Power BI | Product Management | Data Analysi
 
 LinkedIn: https://www.linkedin.com/in/adelana-adewumi-70b312192?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
-Email:adelanaadewumi7@gmail.com / adelanaadewumi1@outlook.com
+Email: adelanaadewumi7@gmail.com / adelanaadewumi1@outlook.com
